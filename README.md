@@ -1,25 +1,25 @@
-
-<h1 align="center" style="font-weight: bold;">Script Ransomware👩‍💻</h1>
-
+<h1 align="center" style="font-weight: bold;">Ransomware Script👩‍💻</h1>
 
 <p align="center">
-    <b>É um software criado com o propósito educativo para a compreensão de um ataque de Ransomware</b>
+    <b>It is software created for educational purposes to understand how a Ransomware attack works.</b>
 </p>
 
-<h2 id="technologies">💻 Tecnologias</h2>
+<h2 id="technologies">💻 Technologies</h2>
 
 - Python 3.14
 - Visual Studio Code
   
-<h2 id="routes">👩‍💻 Pré-Requisitos</h2>
+<h2 id="routes">👩‍💻 Prerequisites</h2>
 
-- Instalar biblioteca cryptography (py -m pip install cryptography)
-- Desativar Antivírus 
+- Install cryptography library (py -m pip install cryptography)
+- Disable Antivirus 
 
-<h2 id="routes">📍 Código </h2>
+<h2 id="routes">📍 Code </h2>
+
 <h3> ransomware.py</h3>
-Ele gera e armazena uma chave, encontra arquivos dentro de uma pasta de trabalho, e para cada arquivo aplica criptografia (substituindo o conteúdo original). Também cria um arquivo de texto com uma mensagem ao usuário pedindo dinehiro.
+
+It generates and stores a key, finds files inside a working directory, and for each file applies encryption (replacing the original content). It also creates a text file with a message to the user requesting money.
 
 <h3> descriptografar.py</h3>
-Restaura arquivos criptografados usando a chave simétrica do Fernet (biblioteca cryptography). Ele carrega a chave de um ficheiro (chave.key), procura recursivamente arquivos numa pasta (test_files), e para cada arquivo aplica a descriptografia e regrava o conteúdo descriptografado no mesmo caminho.
 
+Restores encrypted files using the Fernet symmetric key (cryptography library). It loads the key from a file (chave.key), recursively searches for files in a folder (test_files), and for each file applies decryption and rewrites the decrypted content in the same path.
